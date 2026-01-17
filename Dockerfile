@@ -1,5 +1,5 @@
 # 1. පදනම විදිහට Node.js ගන්නවා (Debian based - Python දාන්න ලේසියි)
-FROM node:18-bullseye
+FROM node:20-bullseye
 
 # 2. වැඩ කරන ෆෝල්ඩර් එක හදනවා
 WORKDIR /home/node/app
@@ -34,4 +34,5 @@ RUN chown -R node:node /home/node/app
 USER node
 
 # 10. බොට් ස්ටාර්ට් කරන කමාන්ඩ් එක
+
 CMD ["node", "launcher.js"]
