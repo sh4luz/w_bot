@@ -35,4 +35,5 @@ USER node
 
 # 10. බොට් ස්ටාර්ට් කරන කමාන්ඩ් එක
 
-CMD ["node", "launcher.js"]
+CMD ["node", "start.js"]
+
